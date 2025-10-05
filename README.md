@@ -1,16 +1,11 @@
-# tugasmodul1
+# STI202202744_IndyAsadMaula_Tugasmodul1
 
-A new Flutter project.
+Tugas Modul 1 Mata Kuliah [Nama Mata Kuliah]
 
-## Getting Started
-
-This project is a starting point for a Flutter application.
-
-A few resources to get you started if this is your first Flutter project:
-
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
-
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+## Implementasi Bab:
+1. Membuat Hello World
+2. Membuat Widget Column
+3. Membuat Widget Row
+4. StatelessWidget dan StatefulWidget
+5. Membuat Form
+6. Pemisahan Widget Kedalam fungsi-fungsi
